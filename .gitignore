@@ -1,0 +1,21 @@
+node_modules/
+dist/
+usb/
+scripts/.cert/
+.tmp-shots/
+
+# Unity project: generated on open, never committed
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/obj/
+unity/UserSettings/
+unity/Build/
+unity/*.log
+unity/CoreCheck/bin/
+unity/CoreCheck/obj/
+.env
+.env.*
+.vite/
+*.log
+.DS_Store
